@@ -1,0 +1,49 @@
+═══════════════════════════════════════════════════════════════
+  INSTRUCCIONES PARA CAMBIAR EL ÍCONO DE LA APP
+═══════════════════════════════════════════════════════════════
+
+📁 UBICACIÓN:
+Coloca tu imagen en esta carpeta:
+C:\Users\pc\Documents\gestion_inventario\assets\icon\
+
+📋 NOMBRE DEL ARCHIVO:
+Tu imagen DEBE llamarse exactamente:
+   app_icon.png
+
+📐 REQUISITOS DE LA IMAGEN:
+✓ Formato: PNG
+✓ Tamaño recomendado: 1024x1024 píxeles (cuadrada)
+✓ Tamaño mínimo: 512x512 píxeles
+✓ Fondo: Transparente o del color que prefieras
+
+═══════════════════════════════════════════════════════════════
+  PASOS RÁPIDOS
+═══════════════════════════════════════════════════════════════
+
+1. Prepara tu imagen (renómbrala a "app_icon.png")
+
+2. Copia tu imagen aquí:
+   C:\Users\pc\Documents\gestion_inventario\assets\icon\app_icon.png
+
+3. Abre una terminal en el proyecto y ejecuta:
+   flutter pub get
+   flutter pub run flutter_launcher_icons
+
+4. Desinstala la app del teléfono
+
+5. Ejecuta: flutter run
+
+6. ¡Listo! Tu nuevo ícono aparecerá en el teléfono
+
+═══════════════════════════════════════════════════════════════
+  SOLUCIÓN DE PROBLEMAS
+═══════════════════════════════════════════════════════════════
+
+Si el ícono no cambia:
+- Asegúrate de que el archivo se llame exactamente "app_icon.png"
+- Desinstala completamente la app del teléfono
+- Ejecuta: flutter clean
+- Vuelve a ejecutar: flutter run
+
+═══════════════════════════════════════════════════════════════
+

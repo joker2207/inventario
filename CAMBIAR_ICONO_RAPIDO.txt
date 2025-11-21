@@ -1,0 +1,41 @@
+══════════════════════════════════════════════════════════
+  GUÍA RÁPIDA PARA CAMBIAR EL ÍCONO
+══════════════════════════════════════════════════════════
+
+📍 PASO 1: COLOCA TU IMAGEN
+──────────────────────────────────────────────────────────
+Carpeta: C:\Users\pc\Documents\gestion_inventario\assets\icon\
+Nombre: app_icon.png
+Formato: PNG (1024x1024 píxeles recomendado)
+
+
+📝 PASO 2: EJECUTA ESTOS COMANDOS (Copia y pega en la terminal)
+──────────────────────────────────────────────────────────
+
+1. Primero:
+   cd C:\Users\pc\Documents\gestion_inventario
+
+2. Luego:
+   flutter pub get
+
+3. Después:
+   flutter pub run flutter_launcher_icons
+
+4. Finalmente:
+   flutter run -d 6e977688
+
+
+📱 IMPORTANTE:
+──────────────────────────────────────────────────────────
+- Si el ícono no cambia, DESINSTALA la app del teléfono primero
+- Luego vuelve a ejecutar: flutter run -d 6e977688
+
+
+✅ VERIFICAR:
+──────────────────────────────────────────────────────────
+Revisa el drawer de aplicaciones en tu teléfono Android
+Deberías ver tu nuevo ícono en lugar del logo de Flutter
+
+
+══════════════════════════════════════════════════════════
+
